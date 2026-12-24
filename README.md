@@ -1,6 +1,6 @@
 # Defence spending
 
-The [Defence Spending map](http://luke-mac-mini.local/defence-atlas/spending/) uses a 2021–2025 research excerpt from the [SIPRI Military Expenditure Database](https://doi.org/10.55163/CQGC9685), revised on 27 April 2026. It shares the Defence Atlas navigation and the conflict module’s Natural Earth basemap and Leaflet assets.
+The [Defence Spending map](https://defenceeconomist.github.io/atlas-spending/) uses a 2021–2025 research excerpt from the [SIPRI Military Expenditure Database](https://doi.org/10.55163/CQGC9685), revised on 27 April 2026. It shares the Defence Atlas navigation and a local copy of the conflict module’s Natural Earth basemap and Leaflet assets.
 
 The measure selector offers calendar-year current US dollars, inflation-adjusted spending in constant 2024 US dollars, and GDP PPP estimates in constant 2024 international dollars. The previous-year comparison uses real percentage change for monetary views. The GDP-share view uses SIPRI’s published GDP shares. Its comparison is the percentage-point difference from the previous calendar year. Missing observations and zero spending are distinct. Changes from a zero spending baseline are unavailable. Country details retain SIPRI estimates and highly uncertain observations.
 
@@ -14,4 +14,6 @@ python3 scripts/import-sipri.py /path/to/SIPRI-Milex-data-1949-2025_v1.2.xlsx
 
 The importer verifies country joins and the excerpt size against the populated numerical cells on each source sheet. The European Union aggregate is excluded from the country map. Review the source workbook, colour flags, year range and unit labels when moving to another release. The map attributes the [SIPRI data source and its terms](https://www.sipri.org/about/terms-and-conditions).
 
-The Observatory publishes `site/` at `/atlas/spending/` and packages the map’s Leaflet and basemap files from the sibling `atlas-conflict` checkout. The Mac mini portal provides the same shared assets through its Atlas routes.
+## Publishing
+
+[Defence Atlas](https://defenceeconomist.github.io/atlas/) links to this map at `/atlas-spending/` on GitHub Pages and the Mac mini. Pushing to main deploys only `site/`. The map includes its navigation and Leaflet 1.9.4 with its licence. Keep the navigation in sync with the Atlas hub.

@@ -307,7 +307,7 @@ function initialise(snapshot, geometry, ppp) {
 
 Promise.all([
   readJson('./data/sipri.json'),
-  readJson('../conflict/data/world.json'),
+  readJson('./data/world.json'),
   readJson('./data/ppp.json').catch(error => {
     console.warn('GDP price levels are unavailable.', error);
     return null;
